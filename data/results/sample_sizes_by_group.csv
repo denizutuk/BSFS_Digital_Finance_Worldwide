@@ -1,0 +1,5 @@
+Account group,Analysis sample (n),Outcome sample (n),Analysis sample (% unweighted),Analysis sample (% equal-economy weighted),Analysis sample (% population weighted)
+No account,29670,29487,36.2,40.3,30.0
+Bank only,24037,22445,29.3,27.4,42.0
+Mobile money only,10340,10335,12.6,12.6,6.1
+Both,17877,16654,21.8,19.8,22.0

@@ -1,0 +1,36 @@
+Variable,Description,Variable in the original data,Coding,N non-missing
+economy,Economy,economy,original,144090
+economycode,Economy code,economycode,original,144090
+regionwb,Regional code,regionwb,original,144090
+pop_adult,"Population 15+, 2023, WDI",pop_adult,original,144090
+wpid_random,Gallup World Poll identifier,wpid_random,original,144090
+wgt,Weight,wgt,original,144090
+age,Respondent age,age,original,144090
+educ,Respondent education level,educ,original,143502
+inc_q,Within-economy household income quintile,inc_q,original,143070
+has_account,Has any account (bank or mobile money),account,1/0,144090
+has_bank,Has an account at a financial institution,account_fin,1/0,144090
+has_mm,Has a mobile money account,account_mob,1/0; missing where not asked,81924
+pay_digital,Made or received a digital payment (past year),anydigpayment,1/0; missing where not asked,102954
+pay_merchant_dig,Made a digital merchant payment,merchantpay_dig,1/0; missing where not asked,102954
+saved_any,Saved any money (past year),saved,1/0; missing where not asked,102954
+saved_formal,Saved at a bank or similar financial institution,fin17a,1/0; DK/refused = missing,102261
+borrowed_any,Borrowed any money (past year),borrowed,1/0; missing where not asked,102954
+borrowed_formal,Borrowed from a bank or similar financial institution,fin22a,1/0; DK/refused = missing,102644
+has_debit_card,Has a debit card,fin2,1/0; DK/refused = missing,143247
+saved_mm,Saved using a mobile money account,fin17b,1/0; DK/refused/not asked = missing,29466
+saved_in_account,Saved in an account (bank or mobile money),"fin17a, fin17b",1 if fin17a or fin17b = yes; 0 if fin17a = no and fin17b not yes,102291
+little_use,Account owner with no digital payment and no saving in the account (main definition),"account, anydigpayment, fin17a, fin17b",1/0; missing if no account,67036
+little_use_alt,Robustness: little_use AND no formal borrowing,"account, anydigpayment, fin17a, fin17b, fin22a",1/0; missing if no account,67029
+female01,Female,female,"1 = female, 0 = male",144090
+urban,Lives in an urban area,urbanicity,"1 = urban, 0 = rural",141564
+in_workforce,In the workforce,emp_in,1/0,140070
+has_phone,Has a mobile phone,con1,1/0; DK/refused = missing,143988
+internet,Used the internet in the past 3 months,internet_use,1/0,144090
+high_income,High-income economy (from regionwb),regionwb,1/0,144090
+age_group,"Age group (1=15-24, 2=25-34, 3=35-44, 4=45-54, 5=55-64, 6=65+)",age,1-6,144090
+acct_group,"Account group (0=none, 1=bank only, 2=mobile money only, 3=both)","account_fin, account_mob",0-3; missing outside analysis sample,81924
+in_analysis_sample,Asked the mobile-money question (four-group sample),account_mob,1/0,144090
+in_outcome_sample,"In four-group sample AND asked the use questions (payments, saving, borrowing)","account_mob, anydigpayment",1/0,144090
+w_equal,Pooled weight: every economy sums to 1,wgt,wgt / sum of wgt in economy,144090
+w_pop,Pooled weight: every economy sums to its adult population,"wgt, pop_adult",wgt x pop_adult / n of economy,144090

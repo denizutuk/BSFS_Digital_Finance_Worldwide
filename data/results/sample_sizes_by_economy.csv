@@ -1,0 +1,141 @@
+economycode,economy,regionwb,Full sample,No account,Bank only,Mobile money only,Both,Analysis sample,Outcome sample,Small cells (<30)
+ALB,Albania,Europe & Central Asia (excluding high income),1000,0,0,0,0,0,0,
+ARG,Argentina,Latin America & Caribbean (excluding high income),1000,158,303,71,468,1000,1000,
+ARM,Armenia,Europe & Central Asia (excluding high income),1000,312,545,6,137,1000,1000,Mobile money only
+AUS,Australia,High income,1000,0,0,0,0,0,0,
+AUT,Austria,High income,1000,0,0,0,0,0,0,
+AZE,Azerbaijan,Europe & Central Asia (excluding high income),1000,0,0,0,0,0,0,
+BEL,Belgium,High income,1002,0,0,0,0,0,0,
+BEN,Benin,Sub-Saharan Africa (excluding high income),1000,399,82,332,187,1000,1000,
+BFA,Burkina Faso,Sub-Saharan Africa (excluding high income),1000,453,81,297,169,1000,1000,
+BGD,Bangladesh,South Asia,1000,624,207,88,81,1000,1000,
+BGR,Bulgaria,Europe & Central Asia (excluding high income),1000,0,0,0,0,0,0,
+BHR,Bahrain,High income,1015,0,0,0,0,0,0,
+BIH,Bosnia and Herzegovina,Europe & Central Asia (excluding high income),1000,0,0,0,0,0,0,
+BLZ,Belize,Latin America & Caribbean (excluding high income),509,160,287,4,58,509,509,Mobile money only
+BOL,Bolivia,Latin America & Caribbean (excluding high income),1000,405,402,33,160,1000,1000,
+BRA,Brazil,Latin America & Caribbean (excluding high income),1000,150,339,10,501,1000,1000,Mobile money only
+BWA,Botswana,Sub-Saharan Africa (excluding high income),1000,278,92,186,444,1000,1000,
+CAN,Canada,High income,1024,0,0,0,0,0,0,
+CHE,Switzerland,High income,1000,0,0,0,0,0,0,
+CHL,Chile,High income,1000,0,0,0,0,0,0,
+CHN,China,East Asia & Pacific (excluding high income),4020,0,0,0,0,0,0,
+CIV,Cote d'Ivoire,Sub-Saharan Africa (excluding high income),1000,357,38,431,174,1000,1000,
+CMR,Cameroon,Sub-Saharan Africa (excluding high income),1000,336,51,419,194,1000,1000,
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa (excluding high income),1000,477,36,324,163,1000,1000,
+COG,"Congo, Rep.",Sub-Saharan Africa (excluding high income),1000,392,42,433,133,1000,1000,
+COL,Colombia,Latin America & Caribbean (excluding high income),1000,446,174,139,241,1000,1000,
+COM,Comoros,Sub-Saharan Africa (excluding high income),1000,482,358,48,112,1000,1000,
+CRI,Costa Rica,Latin America & Caribbean (excluding high income),1003,0,0,0,0,0,0,
+CYP,Cyprus,High income,1010,0,0,0,0,0,0,
+CZE,Czechia,High income,1003,0,0,0,0,0,0,
+DEU,Germany,High income,1000,0,0,0,0,0,0,
+DNK,Denmark,High income,1005,0,0,0,0,0,0,
+DOM,Dominican Republic,Latin America & Caribbean (excluding high income),1000,365,477,13,145,1000,1000,Mobile money only
+DZA,Algeria,Middle East & North Africa (excluding high income),1007,0,0,0,0,0,0,
+ECU,Ecuador,Latin America & Caribbean (excluding high income),1000,363,531,6,100,1000,1000,Mobile money only
+EGY,"Egypt, Arab Rep.",Middle East & North Africa (excluding high income),1001,545,304,67,85,1001,1001,
+ESP,Spain,High income,1000,0,0,0,0,0,0,
+EST,Estonia,High income,1006,0,0,0,0,0,0,
+ETH,Ethiopia,Sub-Saharan Africa (excluding high income),1001,413,458,3,127,1001,1001,Mobile money only
+FIN,Finland,High income,1000,0,0,0,0,0,0,
+FRA,France,High income,1000,0,0,0,0,0,0,
+GAB,Gabon,Sub-Saharan Africa (excluding high income),1000,231,67,429,273,1000,1000,
+GBR,United Kingdom,High income,1000,0,0,0,0,0,0,
+GEO,Georgia,Europe & Central Asia (excluding high income),1000,0,0,0,0,0,0,
+GHA,Ghana,Sub-Saharan Africa (excluding high income),1000,157,25,387,431,1000,1000,Bank only
+GIN,Guinea,Sub-Saharan Africa (excluding high income),1000,559,94,242,105,1000,1000,
+GMB,"Gambia, The",Sub-Saharan Africa (excluding high income),1008,555,207,92,154,1008,1008,
+GRC,Greece,High income,1004,0,0,0,0,0,0,
+GTM,Guatemala,Latin America & Caribbean (excluding high income),1000,594,366,8,32,1000,1000,Mobile money only
+HKG,"Hong Kong SAR, China",High income,1006,0,0,0,0,0,0,
+HND,Honduras,Latin America & Caribbean (excluding high income),1004,575,339,21,69,1004,1004,Mobile money only
+HRV,Croatia,High income,1000,0,0,0,0,0,0,
+HUN,Hungary,High income,1006,0,0,0,0,0,0,
+IDN,Indonesia,East Asia & Pacific (excluding high income),1068,464,395,40,169,1068,1068,
+IND,India,South Asia,3000,290,1918,9,783,3000,3000,Mobile money only
+IRL,Ireland,High income,1000,0,0,0,0,0,0,
+IRN,"Iran, Islamic Rep.",Middle East & North Africa (excluding high income),1008,87,807,0,114,1008,1008,Mobile money only
+IRQ,Iraq,Middle East & North Africa (excluding high income),1000,617,223,21,139,1000,1000,Mobile money only
+ISL,Iceland,High income,500,0,0,0,0,0,0,
+ISR,Israel,High income,1001,0,0,0,0,0,0,
+ITA,Italy,High income,1001,0,0,0,0,0,0,
+JOR,Jordan,Middle East & North Africa (excluding high income),1006,520,291,63,132,1006,1006,
+JPN,Japan,High income,1008,0,0,0,0,0,0,
+KAZ,Kazakhstan,Europe & Central Asia (excluding high income),1000,107,390,22,481,1000,1000,Mobile money only
+KEN,Kenya,Sub-Saharan Africa (excluding high income),1000,85,22,435,458,1000,1000,Bank only
+KGZ,Kyrgyz Republic,Europe & Central Asia (excluding high income),1000,266,427,19,288,1000,1000,Mobile money only
+KHM,Cambodia,East Asia & Pacific (excluding high income),1000,677,202,18,103,1000,1000,Mobile money only
+KOR,"Korea, Rep.",High income,1003,26,450,3,524,1003,0,"No account, Mobile money only"
+KWT,Kuwait,High income,1003,0,0,0,0,0,0,
+LAO,Lao PDR,East Asia & Pacific (excluding high income),1000,577,303,3,117,1000,1000,Mobile money only
+LBN,Lebanon,Middle East & North Africa (excluding high income),1010,761,219,14,16,1010,1010,"Mobile money only, Both"
+LBR,Liberia,Sub-Saharan Africa (excluding high income),1001,458,41,407,95,1001,1001,
+LBY,Libya,Middle East & North Africa (excluding high income),1000,0,0,0,0,0,0,
+LKA,Sri Lanka,South Asia,1000,174,799,2,25,1000,1000,"Mobile money only, Both"
+LSO,Lesotho,Sub-Saharan Africa (excluding high income),1020,306,89,302,323,1020,1020,
+LTU,Lithuania,High income,1012,0,0,0,0,0,0,
+LVA,Latvia,High income,1001,0,0,0,0,0,0,
+MAR,Morocco,Middle East & North Africa (excluding high income),1014,528,424,22,40,1014,1014,Mobile money only
+MDA,Moldova,Europe & Central Asia (excluding high income),1000,0,0,0,0,0,0,
+MDG,Madagascar,Sub-Saharan Africa (excluding high income),1000,733,45,170,52,1000,1000,
+MEX,Mexico,Latin America & Caribbean (excluding high income),1050,495,458,5,92,1050,1050,Mobile money only
+MKD,North Macedonia,Europe & Central Asia (excluding high income),1000,0,0,0,0,0,0,
+MLI,Mali,Sub-Saharan Africa (excluding high income),1002,378,58,407,159,1002,1002,
+MLT,Malta,High income,1006,0,0,0,0,0,0,
+MNE,Montenegro,Europe & Central Asia (excluding high income),1000,0,0,0,0,0,0,
+MNG,Mongolia,East Asia & Pacific (excluding high income),1000,14,349,1,636,1000,1000,"No account, Mobile money only"
+MOZ,Mozambique,Sub-Saharan Africa (excluding high income),1008,330,101,295,282,1008,1008,
+MRT,Mauritania,Sub-Saharan Africa (excluding high income),1000,0,0,0,0,0,0,
+MUS,Mauritius,Sub-Saharan Africa (excluding high income),1000,72,772,1,155,1000,1000,Mobile money only
+MWI,Malawi,Sub-Saharan Africa (excluding high income),1000,459,31,393,117,1000,1000,
+MYS,Malaysia,East Asia & Pacific (excluding high income),1000,124,472,12,392,1000,1000,Mobile money only
+NAM,Namibia,Sub-Saharan Africa (excluding high income),1000,223,214,99,464,1000,1000,
+NER,Niger,Sub-Saharan Africa (excluding high income),1000,794,112,38,56,1000,1000,
+NGA,Nigeria,Sub-Saharan Africa (excluding high income),1000,216,313,28,443,1000,1000,Mobile money only
+NIC,Nicaragua,Latin America & Caribbean (excluding high income),1130,824,187,32,87,1130,1130,
+NLD,Netherlands,High income,1004,0,0,0,0,0,0,
+NOR,Norway,High income,1007,0,0,0,0,0,0,
+NPL,Nepal,South Asia,1000,344,525,26,105,1000,1000,Mobile money only
+NZL,New Zealand,High income,1000,0,0,0,0,0,0,
+OMN,Oman,High income,1000,0,0,0,0,0,0,
+PAK,Pakistan,South Asia,1000,682,85,101,132,1000,1000,
+PAN,Panama,High income,1010,377,290,29,314,1010,1010,Mobile money only
+PER,Peru,Latin America & Caribbean (excluding high income),1000,401,187,94,318,1000,1000,
+PHL,Philippines,East Asia & Pacific (excluding high income),1000,511,231,150,108,1000,1000,
+POL,Poland,High income,1003,0,0,0,0,0,0,
+PRT,Portugal,High income,1001,0,0,0,0,0,0,
+PRY,Paraguay,Latin America & Caribbean (excluding high income),1000,387,280,149,184,1000,1000,
+PSE,West Bank and Gaza,Middle East & North Africa (excluding high income),1000,567,370,7,56,1000,1000,Mobile money only
+ROU,Romania,High income,1000,0,0,0,0,0,0,
+RUS,Russian Federation,Europe & Central Asia (excluding high income),1000,142,783,1,74,1000,0,Mobile money only
+SAU,Saudi Arabia,High income,1018,221,424,8,365,1018,1018,Mobile money only
+SEN,Senegal,Sub-Saharan Africa (excluding high income),1000,189,85,269,457,1000,1000,
+SGP,Singapore,High income,1000,15,359,1,625,1000,0,"No account, Mobile money only"
+SLE,Sierra Leone,Sub-Saharan Africa (excluding high income),1001,564,64,255,118,1001,1001,
+SLV,El Salvador,Latin America & Caribbean (excluding high income),1000,559,389,11,41,1000,1000,Mobile money only
+SRB,Serbia,Europe & Central Asia (excluding high income),1000,0,0,0,0,0,0,
+SVK,Slovak Republic,High income,1001,0,0,0,0,0,0,
+SVN,Slovenia,High income,1001,0,0,0,0,0,0,
+SWE,Sweden,High income,1004,0,0,0,0,0,0,
+SWZ,Eswatini,Sub-Saharan Africa (excluding high income),1051,282,158,232,379,1051,1051,
+TCD,Chad,Sub-Saharan Africa (excluding high income),1000,729,99,72,100,1000,1000,
+TGO,Togo,Sub-Saharan Africa (excluding high income),1000,347,93,277,283,1000,1000,
+THA,Thailand,East Asia & Pacific (excluding high income),1000,84,586,6,324,1000,1000,Mobile money only
+TJK,Tajikistan,Europe & Central Asia (excluding high income),1000,368,459,15,158,1000,1000,Mobile money only
+TTO,Trinidad and Tobago,High income,502,0,0,0,0,0,0,
+TUN,Tunisia,Middle East & North Africa (excluding high income),1000,571,398,1,30,1000,1000,Mobile money only
+TUR,Turkiye,Europe & Central Asia (excluding high income),1000,153,575,1,271,1000,1000,Mobile money only
+TWN,"Taiwan, China",High income,1000,0,0,0,0,0,0,
+TZA,Tanzania,Sub-Saharan Africa (excluding high income),1000,346,67,405,182,1000,1000,
+UGA,Uganda,Sub-Saharan Africa (excluding high income),1000,207,49,466,278,1000,1000,
+UKR,Ukraine,Europe & Central Asia (excluding high income),1000,0,0,0,0,0,0,
+URY,Uruguay,High income,1000,0,0,0,0,0,0,
+USA,United States,High income,1000,0,0,0,0,0,0,
+UZB,Uzbekistan,Europe & Central Asia (excluding high income),1000,0,0,0,0,0,0,
+VEN,"Venezuela, RB",Latin America & Caribbean (excluding high income),1000,94,527,8,371,1000,1000,Mobile money only
+VNM,Viet Nam,East Asia & Pacific (excluding high income),1000,315,316,6,363,1000,1000,Mobile money only
+XKX,Kosovo,Europe & Central Asia (excluding high income),1000,0,0,0,0,0,0,
+ZAF,South Africa,Sub-Saharan Africa (excluding high income),1000,189,511,28,272,1000,1000,Mobile money only
+ZMB,Zambia,Sub-Saharan Africa (excluding high income),1000,168,30,497,305,1000,1000,
+ZWE,Zimbabwe,Sub-Saharan Africa (excluding high income),1001,467,80,275,179,1001,1001,
