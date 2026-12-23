@@ -1,0 +1,81 @@
+level,category,weight,group,n,valid_n,weighted_count,total_weight,pct
+overall,Overall,equal,No account,29670,81924,32.202601360509995,80.0,40.25325170063749
+overall,Overall,equal,Bank only,24037,81924,21.921069417003686,80.0,27.40133677125461
+overall,Overall,equal,Mobile money only,10340,81924,10.057941795581732,80.0,12.572427244477165
+overall,Overall,equal,Both,17877,81924,15.818387426904593,80.0,19.77298428363074
+overall,Overall,population,No account,29670,81924,1048145919.645713,3497708030.996435,29.966649884928067
+overall,Overall,population,Bank only,24037,81924,1468580353.8196015,3497708030.996435,41.986933752192826
+overall,Overall,population,Mobile money only,10340,81924,211662802.5035171,3497708030.996435,6.0514714386614505
+overall,Overall,population,Both,17877,81924,769318955.0276033,3497708030.996435,21.994944924217645
+regionwb,East Asia & Pacific (excluding high income),equal,No account,2766,8068,2.6746185181842943,8.0,33.432731477303676
+regionwb,East Asia & Pacific (excluding high income),equal,Bank only,2854,8068,2.6406109496294294,8.0,33.00763687036787
+regionwb,East Asia & Pacific (excluding high income),equal,Mobile money only,236,8068,0.25737636597364877,8.0,3.2172045746706095
+regionwb,East Asia & Pacific (excluding high income),equal,Both,2212,8068,2.427394166212628,8.0,30.342427077657852
+regionwb,East Asia & Pacific (excluding high income),population,No account,2766,8068,174468028.49338782,477788499.99595964,36.51574462233042
+regionwb,East Asia & Pacific (excluding high income),population,Bank only,2854,8068,161835740.59895602,477788499.99595964,33.871836722801945
+regionwb,East Asia & Pacific (excluding high income),population,Mobile money only,236,8068,23576208.472962476,477788499.99595964,4.934444523709098
+regionwb,East Asia & Pacific (excluding high income),population,Both,2212,8068,117908522.43065332,477788499.99595964,24.677974131158535
+regionwb,Europe & Central Asia (excluding high income),equal,No account,1348,6000,1.5389759250948118,6.0,25.649598751580196
+regionwb,Europe & Central Asia (excluding high income),equal,Bank only,3179,6000,3.052791506485884,6.0,50.879858441431395
+regionwb,Europe & Central Asia (excluding high income),equal,Mobile money only,64,6000,0.08186865537719411,6.0,1.364477589619902
+regionwb,Europe & Central Asia (excluding high income),equal,Both,1409,6000,1.3263639130421099,6.0,22.106065217368496
+regionwb,Europe & Central Asia (excluding high income),population,No account,1348,6000,43679134.436314695,213434127.99973726,20.464925101560357
+regionwb,Europe & Central Asia (excluding high income),population,Bank only,3179,6000,137447294.59795117,213434127.99973726,64.39799290117294
+regionwb,Europe & Central Asia (excluding high income),population,Mobile money only,64,6000,821099.1381368488,213434127.99973726,0.3847084558744324
+regionwb,Europe & Central Asia (excluding high income),population,Both,1409,6000,31486599.827334553,213434127.99973726,14.75237354139227
+regionwb,High income,equal,No account,639,4031,0.621970614298351,4.0,15.549265357458776
+regionwb,High income,equal,Bank only,1523,4031,1.466771878637889,4.0,36.669296965947225
+regionwb,High income,equal,Mobile money only,41,4031,0.04418283363880804,4.0,1.1045708409702009
+regionwb,High income,equal,Both,1828,4031,1.867074673424952,4.0,46.6768668356238
+regionwb,High income,population,No account,639,4031,8074010.070977996,79839633.00017557,10.112784550199827
+regionwb,High income,population,Bank only,1523,4031,30663397.101776652,79839633.00017557,38.40623503581138
+regionwb,High income,population,Mobile money only,41,4031,409089.651761147,79839633.00017557,0.5123891936730814
+regionwb,High income,population,Both,1828,4031,40693136.175659776,79839633.00017557,50.96859122031572
+regionwb,Latin America & Caribbean (excluding high income),equal,No account,5976,14693,6.1253828271154545,15.0,40.835885514103026
+regionwb,Latin America & Caribbean (excluding high income),equal,Bank only,5246,14693,5.209204946045067,15.0,34.72803297363377
+regionwb,Latin America & Caribbean (excluding high income),equal,Mobile money only,604,14693,0.6227077788722377,15.0,4.151385192481585
+regionwb,Latin America & Caribbean (excluding high income),equal,Both,2867,14693,3.0427044479672416,15.0,20.284696319781613
+regionwb,Latin America & Caribbean (excluding high income),population,No account,5976,14693,137731819.34108964,454625677.9966881,30.295653326931742
+regionwb,Latin America & Caribbean (excluding high income),population,Bank only,5246,14693,145872201.947298,454625677.9966881,32.08622148007237
+regionwb,Latin America & Caribbean (excluding high income),population,Mobile money only,604,14693,15118720.534055088,454625677.9966881,3.325531589125334
+regionwb,Latin America & Caribbean (excluding high income),population,Both,2867,14693,155902936.17424542,454625677.9966881,34.29259360387056
+regionwb,Middle East & North Africa (excluding high income),equal,No account,4196,8039,4.443115367879587,8.0,55.538942098494836
+regionwb,Middle East & North Africa (excluding high income),equal,Bank only,3036,8039,2.7714795220511776,8.0,34.64349402563972
+regionwb,Middle East & North Africa (excluding high income),equal,Mobile money only,195,8039,0.21096150699274416,8.0,2.6370188374093018
+regionwb,Middle East & North Africa (excluding high income),equal,Both,612,8039,0.5744436030764906,8.0,7.180545038456132
+regionwb,Middle East & North Africa (excluding high income),population,No account,4196,8039,100708807.92370576,228051330.9996524,44.16058765465362
+regionwb,Middle East & North Africa (excluding high income),population,Bank only,3036,8039,98926928.96889663,228051330.9996524,43.37923770725435
+regionwb,Middle East & North Africa (excluding high income),population,Mobile money only,195,8039,7786048.867191628,228051330.9996524,3.414165062340064
+regionwb,Middle East & North Africa (excluding high income),population,Both,612,8039,20629545.23985838,228051330.9996524,9.046009575751972
+regionwb,South Asia,equal,No account,2114,7000,1.987119519712076,5.0,39.74239039424152
+regionwb,South Asia,equal,Bank only,3534,7000,2.2548145452266644,5.0,45.09629090453329
+regionwb,South Asia,equal,Mobile money only,226,7000,0.22650829431295397,5.0,4.530165886259079
+regionwb,South Asia,equal,Both,1126,7000,0.5315576407483058,5.0,10.631152814966116
+regionwb,South Asia,population,No account,2114,7000,312850245.8519078,1394680129.0039697,22.431684466267846
+regionwb,South Asia,population,Bank only,3534,7000,775993733.7495584,1394680129.0039697,55.639548998503706
+regionwb,South Asia,population,Mobile money only,226,7000,31327854.792330448,1394680129.0039697,2.246239416539452
+regionwb,South Asia,population,Both,1126,7000,274508294.610173,1394680129.0039697,19.682527118688995
+regionwb,Sub-Saharan Africa (excluding high income),equal,No account,12631,34093,14.811418588225417,34.0,43.562995847721815
+regionwb,Sub-Saharan Africa (excluding high income),equal,Bank only,4665,34093,4.525396068927573,34.0,13.309988438022273
+regionwb,Sub-Saharan Africa (excluding high income),equal,Mobile money only,8974,34093,8.614336360414145,34.0,25.33628341298278
+regionwb,Sub-Saharan Africa (excluding high income),equal,Both,7823,34093,6.048848982432865,34.0,17.790732301273135
+regionwb,Sub-Saharan Africa (excluding high income),population,No account,12631,34093,270633873.5283294,649288632.0002522,41.68159739599819
+regionwb,Sub-Saharan Africa (excluding high income),population,Bank only,4665,34093,117841056.85516457,649288632.0002522,18.149256131611864
+regionwb,Sub-Saharan Africa (excluding high income),population,Mobile money only,8974,34093,132623781.04707946,649288632.0002522,20.426013102756425
+regionwb,Sub-Saharan Africa (excluding high income),population,Both,7823,34093,128189920.56967881,649288632.0002522,19.743133369633526
+income,High income,equal,No account,639,4031,0.621970614298351,4.0,15.549265357458776
+income,High income,equal,Bank only,1523,4031,1.466771878637889,4.0,36.669296965947225
+income,High income,equal,Mobile money only,41,4031,0.04418283363880804,4.0,1.1045708409702009
+income,High income,equal,Both,1828,4031,1.867074673424952,4.0,46.6768668356238
+income,High income,population,No account,639,4031,8074010.070977996,79839633.00017557,10.112784550199827
+income,High income,population,Bank only,1523,4031,30663397.101776652,79839633.00017557,38.40623503581138
+income,High income,population,Mobile money only,41,4031,409089.651761147,79839633.00017557,0.5123891936730814
+income,High income,population,Both,1828,4031,40693136.175659776,79839633.00017557,50.96859122031572
+income,Other economies,equal,No account,29031,77893,31.58063074621164,76.0,41.553461508173214
+income,Other economies,equal,Bank only,22514,77893,20.454297538365793,76.0,26.91354939258657
+income,Other economies,equal,Mobile money only,10299,77893,10.013758961942923,76.0,13.175998634135425
+income,Other economies,equal,Both,16049,77893,13.951312753479641,76.0,18.356990465104793
+income,Other economies,population,No account,29031,77893,1040071909.5747352,3417868397.9962597,30.430425881361664
+income,Other economies,population,Bank only,22514,77893,1437916956.717825,3417868397.9962597,42.0705770169738
+income,Other economies,population,Mobile money only,10299,77893,211253712.85175595,3417868397.9962597,6.180861526898004
+income,Other economies,population,Both,16049,77893,728625818.8519435,3417868397.9962597,21.31813557476653
